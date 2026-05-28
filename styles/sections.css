@@ -46,6 +46,10 @@
     color: white;
 
     z-index: 1;
+
+    &:has(.text-lg) {
+        padding: 12px;
+    }
 }
 
 /* TITULO */
