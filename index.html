@@ -1,136 +1,432 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Portal de Notícias</title>
+
     <link rel="stylesheet" href="./styles/index.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet"
+    >
 </head>
+
 <body>
+
     <header class="container">
+
+        <!-- MENU PRINCIPAL -->
         <nav id="primary" class="grid">
+
             <div>
-                <img src="assets/icons/hamburger.png" alt="ícone de menu">
+                <img src="assets/icons/hamburger.png" alt="Ícone de menu">
                 <strong>Menu</strong>
             </div>
+
             <div>
-                <img src="assets/logo.png" alt="logo tecnologia">
+                <img src="assets/logo.png" alt="Logo do portal">
             </div>
+
             <div>
                 <strong>Buscar</strong>
-                <img src="assets/icons/lupa.png" alt="ícone de lupa">
+                <img src="assets/icons/lupa.png" alt="Ícone de busca">
             </div>
+
         </nav>
+
+        <!-- MENU SECUNDÁRIO -->
         <nav id="secondary" class="grid grid-flow-col">
-            <a href="#">Inteligência artificial</a>
+
+            <a href="#">Inteligência Artificial</a>
             <a href="#">Blockchain</a>
             <a href="#">Hologramas</a>
-            <a href="#">Internet </a>
+            <a href="#">Internet</a>
             <a href="#">Vestíveis</a>
             <a href="#">Realidade Aumentada</a>
             <a href="#">Realidade Virtual</a>
+
         </nav>
+
     </header>
 
     <main class="grid container">
-       <section id="featured">
 
-    <!-- imagem grande -->
-    <figure class="card main-card">
-        <img src="assets/images/robo.jpg" alt="">
+        <!-- DESTAQUE PRINCIPAL -->
+        <section id="featured">
 
-        <figcaption>
-            <span class="content-tag">Robotica</span>
-            <h2 class="text-2xl">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit.
-            </h2>
-        </figcaption>
-    </figure>
+            <!-- CARD GRANDE -->
+            <figure class="card main-card">
 
-    <!-- imagens menores -->
-    <div class="side-cards">
-
-            <figure class="card">
-                <img src="assets/images/tech1.jpg" alt="texto qualquer">
+                <img src="assets/images/robo.jpg" alt="Robô futurista">
 
                 <figcaption>
-                    <span class="content-tag">Hologramas</span>
-                    <h2 class="text-lg">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+
+                    <span class="content-tag">Robótica</span>
+
+                    <h2 class="text-2xl">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
                     </h2>
+
                 </figcaption>
+
             </figure>
 
-            <figure class="card">
-                <img src="assets/images/tech2.jpg" alt="texto qualquer">
+            <!-- CARDS MENORES -->
+            <div class="side-cards">
 
-                                <figcaption>
-                    <span class="content-tag">Internet</span>
-                    <h2 class="text-lg">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </h2>
-                </figcaption>
-                
-            </figure >
+                <figure class="card">
 
-            <figure class="card">
-                <img src="assets/images/tech3.jpg" alt="texto qualquer">
+                    <img src="assets/images/tech1.jpg" alt="Hologramas futuristas">
 
-                <figcaption>
-                    <span class="content-tag">Vestiveis</span>
-                    <h2 class="text-lg">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </h2>
-                </figcaption>
-            </figure>
+                    <figcaption>
 
-             <figure class="card">
-                <img src="assets/images/tech4.jpg" alt="texto qualquer">
+                        <span class="content-tag">Hologramas</span>
 
-                                <figcaption>
-                    <span class="content-tag">Realidade Virtual</span>
-                    <h2 class="text-lg">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    </h2>
-                </figcaption>
-            </figure>
+                        <h2 class="text-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </h2>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="card">
+
+                    <img src="assets/images/tech2.jpg" alt="Internet moderna">
+
+                    <figcaption>
+
+                        <span class="content-tag">Internet</span>
+
+                        <h2 class="text-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </h2>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="card">
+
+                    <img src="assets/images/tech3.jpg" alt="Tecnologia vestível">
+
+                    <figcaption>
+
+                        <span class="content-tag">Vestíveis</span>
+
+                        <h2 class="text-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </h2>
+
+                    </figcaption>
+
+                </figure>
+
+                <figure class="card">
+
+                    <img src="assets/images/tech4.jpg" alt="Realidade virtual">
+
+                    <figcaption>
+
+                        <span class="content-tag">Realidade Virtual</span>
+
+                        <h2 class="text-lg">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                        </h2>
+
+                    </figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- MAIS LIDAS -->
+        <section id="weekly">
+
+            <header class="grid grid-flow-col">
+
+                <h3>Mais Lidas da Semana</h3>
+
+                <a href="#" class="grid grid-flow-col">
+
+                    <strong>Ver tudo</strong>
+                    <span></span>
+
+                </a>
+
+            </header>
+
+            <div class="grid gap-16 weekly-content">
+
+                <figure>
+
+                    <span>Veículos</span>
+
+                    <img src="./assets/images/car.jpg" alt="Carro futurista">
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                </figure>
+
+                <figure>
+
+                    <span>Internet</span>
+
+                    <img src="./assets/images/satelite.jpg" alt="Satélite em órbita">
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                </figure>
+
+                <figure>
+
+                    <span>Realidade Virtual</span>
+
+                    <img src="./assets/images/oculus.jpg" alt="Óculos VR">
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                </figure>
+
+                <figure>
+
+                    <span>Hologramas</span>
+
+                    <img src="./assets/images/holograma.jpg" alt="Holograma futurista">
+
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    </p>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <div class="content-wrapper">
+
+            <!-- IA -->
+            <section id="ai">
+
+                <header class="grid grid-flow-col">
+
+                    <h3>Destaques da Inteligência Artificial</h3>
+
+                    <a href="#" class="grid grid-flow-col">
+
+                        <strong>Ver tudo</strong>
+                        <span></span>
+
+                    </a>
+
+                </header>
+
+                <div class="grid gap-32">
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+
+                            <span class="content-tag">
+                                Inteligência Artificial
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                            <p class="text-sm">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur porro eaque officiis omnis molestias ad magnam soluta.
+                            </p>
+
+                        </div>
+
+                        <div>
+                            <img src="assets/images/programando.jpg" alt="Pessoa programando">
+                        </div>
+
+                    </article>
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+
+                            <span class="content-tag">
+                                Inteligência Artificial
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                            <p class="text-sm">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur porro eaque officiis omnis molestias ad magnam soluta.
+                            </p>
+
+                        </div>
+
+                        <div>
+                            <img src="assets/images/tech2.jpg" alt="Tecnologia futurista">
+                        </div>
+
+                    </article>
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+
+                            <span class="content-tag">
+                                Inteligência Artificial
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                            <p class="text-sm">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur porro eaque officiis omnis molestias ad magnam soluta.
+                            </p>
+
+                        </div>
+
+                        <div>
+                            <img src="assets/images/tech3.jpg" alt="Tecnologia avançada">
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- ANÚNCIO -->
+            <aside id="ads">
+
+                <img src="assets/images/tech1.jpg" alt="Publicidade">
+
+            </aside>
+
+            <!-- MAIS CONTEÚDO -->
+            <section id="more">
+
+                <header class="grid grid-flow-col">
+
+                    <h3>Viu isso aqui?</h3>
+
+                    <a href="#" class="grid grid-flow-col">
+
+                        <strong>Ver tudo</strong>
+                        <span></span>
+
+                    </a>
+
+                </header>
+
+                <div class="grid gap-32">
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+                            <img src="assets/images/robo.jpg" alt="Robô futurista">
+                        </div>
+
+                        <div>
+
+                            <span class="content-tag">
+                                Inteligência Artificial
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+                            <img src="assets/images/tech1.jpg" alt="Tecnologia holográfica">
+                        </div>
+
+                        <div>
+
+                            <span class="content-tag">
+                                Hologramas
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+                            <img src="assets/images/tech2.jpg" alt="Internet moderna">
+                        </div>
+
+                        <div>
+
+                            <span class="content-tag">
+                                Internet
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                    <article class="grid grid-flow-col gap-16">
+
+                        <div>
+                            <img src="assets/images/tech3.jpg" alt="Dispositivos inteligentes">
+                        </div>
+
+                        <div>
+
+                            <span class="content-tag">
+                                Tecnologia
+                            </span>
+
+                            <h3 class="text-xl">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
         </div>
 
-        </section>
-        <section id="weekly">
-            <header class="grid grid-flow-col">
-                <h3>Mais Lidas da Semana</h3>
-                <a href="#" class="grid grid-flow-col">
-                    <strong>Ver ttudo</strong>
-                    <span></span>
-                </a>
-            </header>
-            <div class="grid gap-16">
-                <figure>
-                    <span>Veículops</span>
-                    <img src="./assets/images/car.jpg" alt="">
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo quia sint quas, eaque </p>
-                </figure>
-            </div>
-                <figure>
-                    <span>Internet</span>
-                    <img src="./assets/images/satelite.jpg" alt="">
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo quia sint quas, eaque </p>
-                </figure>
-                 <figure>
-                    <span>Realidade Virtual</span>
-                    <img src="./assets/images/oculus.jpg" alt="">
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo quia sint quas, eaque </p>
-                </figure>
-                <figure>
-                    <span>Hologramas</span>
-                    <img src="./assets/images/holograma.jpg" alt="">
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Explicabo quia sint quas, eaque </p>
-                </figure>
-        </section>
     </main>
+
 </body>
 </html>
