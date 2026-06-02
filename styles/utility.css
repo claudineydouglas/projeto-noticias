@@ -1,4 +1,4 @@
-/* utility-first*/
+/* Utility First */
 
 .grid {
     display: grid;
@@ -9,7 +9,7 @@
 }
 
 .grid-cols-2 {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
 }
 
 .gap-16 {
@@ -33,5 +33,5 @@
 }
 
 .text-sm {
-    font: var(--h4);
+    font: var(--text-sm);
 }

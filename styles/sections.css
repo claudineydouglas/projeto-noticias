@@ -1,26 +1,27 @@
-section {
-    header {
-        border-top: 1px solid var(--stroke-color);
-        padding-block: 12px 24px;
-        font: var(--text-span);
-    }
-
-    a {
-        justify-self: end;
-        align-items: center;
-        gap: 8px;
-
-        span {
-            background-image: url(../assets/icons/seta-direita.png);
-            width: 16px;
-            height: 16px;
-        }
-    }
-
-    &:hover span {
-        background-image: url(../assets/icons/seta-direita-azul.png);
-    }
+section header {
+    border-top: 1px solid var(--stroke-color);
+    padding-block: 12px 24px;
+    font: var(--text-span);
 }
+
+section a {
+    justify-self: end;
+    align-items: center;
+    gap: 8px;
+}
+
+section a span {
+    background-image: url(../assets/icons/seta-direita.png);
+    background-repeat: no-repeat;
+    width: 16px;
+    height: 16px;
+}
+
+section a:hover span {
+    background-image: url(../assets/icons/seta-direita-azul.png);
+}
+
+/* FEATURED */
 
 #featured {
     display: grid;
@@ -42,13 +43,13 @@ section {
     display: block;
 }
 
-/* CARD PRINCIPAL */
+/* CARDS */
+
 .card {
     position: relative;
     overflow: hidden;
 }
 
-/* SOMBRA SOBRE A IMAGEM */
 .card::before {
     content: "";
     position: absolute;
@@ -61,49 +62,109 @@ section {
     );
 }
 
-/* TEXTO */
 .card figcaption {
     position: absolute;
     bottom: 0;
-
     padding: 24px;
     color: white;
-
     z-index: 1;
-
-    &:has(.text-lg) {
-        padding: 12px;
-    }
 }
 
-/* TITULO */
 .card figcaption h2 {
     margin-top: 8px;
 }
 
-#weekly {
+/* WEEKLY */
 
-    &>div {
-        grid-template-columns: repeat(4, 292px);
-    }
+#weekly > div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
 
-   img {
-     height: 160px;
- }
-   }
+#weekly img {
+    height: 160px;
+    width: 100%;
+    object-fit: cover;
+}
 
-   figure {
+/* FIGURE */
+
+figure {
     position: relative;
+}
 
-    .content-tag {
-        position: absolute;
-        top: 8px;
-        left: 8px;
-    }
+figure .content-tag {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+}
 
-    p {
-      margin-top: 8px;
-      font-weight: 800;  
-    }
+figure p {
+    margin-top: 8px;
+    font-weight: 800;
+}
 
-   }
+/* IA */
+
+#ai {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+#ai .grid {
+    flex: 1;
+}
+
+#ai img {
+    width: 176px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+#ai h3 {
+    margin-block: 8px;
+}
+
+/* MORE */
+
+#more h3 {
+    margin-top: 32px;
+}
+
+#more img {
+    width: 72px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* LAYOUT DUAS COLUNAS */
+
+.content-wrapper {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+/* ASIDE */
+
+#ads img {
+    width: 50%;
+    display: block;
+    border-radius: 4px;
+}
+
+
+aside {
+   padding-block: 32px;
+   display: flex;
+   align-items: center;
+}
